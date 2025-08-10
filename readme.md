@@ -49,8 +49,8 @@ whatsappClone/
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-username/whatsapp-clone.git
-   cd whatsappClone/backend
+   git clone https://github.com/nitin-sharma-7/whatapp_backend.git
+   cd whatapp_backend
    ```
 
 2. **Create a `.env` file:**
@@ -86,7 +86,8 @@ node utils/process.js
 1. **Navigate to the frontend folder:**
 
    ```bash
-   cd ../whatsapp-web-ui
+   git clone https://github.com/nitin-sharma-7/whatsapp_frontend.git
+
    ```
 
 2. **Create a `.env` file (if needed):**
