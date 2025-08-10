@@ -1,5 +1,9 @@
 # WhatsApp Clone
 
+live demo
+
+https://whatsapnit.netlify.app/
+
 A full-stack WhatsApp web clone built with the MERN stack.
 
 ---
